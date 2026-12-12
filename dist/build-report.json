@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-11T22:41:07.638Z",
+  "builtAt": "2026-12-12T21:19:14.255Z",
   "offline": false,
   "seasonCounts": [
     9,
@@ -10,11 +10,11 @@
   "episodeCount": 103,
   "sources": [
     {
-      "source": "sheet:hb2",
+      "source": "sheet:cb",
       "status": "ok"
     },
     {
-      "source": "sheet:cb",
+      "source": "sheet:hb2",
       "status": "ok"
     },
     {
@@ -26,7 +26,7 @@
       "status": "ok"
     },
     {
-      "source": "drive:15EIpp2j9rXfuoAPJlXF8ep74LABgMH2U",
+      "source": "drive:1BQ2STVVDgtULuC9CwtKEYfSs8NPIIj0B",
       "status": "ok"
     },
     {
@@ -34,7 +34,15 @@
       "status": "ok"
     },
     {
-      "source": "drive:1BQ2STVVDgtULuC9CwtKEYfSs8NPIIj0B",
+      "source": "drive:15EIpp2j9rXfuoAPJlXF8ep74LABgMH2U",
+      "status": "ok"
+    },
+    {
+      "source": "drive:1zBfNvZuzVyydiRUQ3brixL_K4ykIENHH",
+      "status": "ok"
+    },
+    {
+      "source": "drive:15EIpp2j9rXfuoAPJlXF8ep74LABgMH2U",
       "status": "ok"
     },
     {
@@ -47,14 +55,6 @@
     },
     {
       "source": "drive:1F20hXdUMZYozPCpE77vdsbVRaN92kOrd",
-      "status": "ok"
-    },
-    {
-      "source": "drive:15EIpp2j9rXfuoAPJlXF8ep74LABgMH2U",
-      "status": "ok"
-    },
-    {
-      "source": "drive:1zBfNvZuzVyydiRUQ3brixL_K4ykIENHH",
       "status": "ok"
     },
     {
@@ -74,6 +74,14 @@
       "status": "ok"
     },
     {
+      "source": "drive:1SfWvymu8GTCT3TnPrlHt0T9jxz8yhzUo",
+      "status": "ok"
+    },
+    {
+      "source": "drive:1oU5affNaIftsJnvTXeYeDYHgeFQmSkaY",
+      "status": "ok"
+    },
+    {
       "source": "drive:1l_tbvF5UFj0nNYsglDFrYoinh0aIeEmF",
       "status": "ok"
     },
@@ -98,14 +106,6 @@
       "status": "ok"
     },
     {
-      "source": "drive:1SfWvymu8GTCT3TnPrlHt0T9jxz8yhzUo",
-      "status": "ok"
-    },
-    {
-      "source": "drive:1oU5affNaIftsJnvTXeYeDYHgeFQmSkaY",
-      "status": "ok"
-    },
-    {
       "source": "drive:1_qtPQDbbDk31bS7eBA3vtkJ3_FHQP3TF",
       "status": "ok"
     },
@@ -114,15 +114,35 @@
       "status": "ok"
     },
     {
+      "source": "pixel:/y1AECf9N/0 - Specials",
+      "status": "ok"
+    },
+    {
+      "source": "pixel:/rwPVCu7Z/01 - Substitute Soul Reaper [Sub]",
+      "status": "ok"
+    },
+    {
       "source": "pixel:/9spuTVX2/0 - Specials",
       "status": "ok"
     },
     {
-      "source": "pixel:/goCGsiJG/2 - Soul Society [Dub]",
+      "source": "pixel:/goCGsiJG/1 - Substitute Soul Reaper [Dub]",
       "status": "ok"
     },
     {
-      "source": "pixel:/goCGsiJG/1 - Substitute Soul Reaper [Dub]",
+      "source": "pixel:/rwPVCu7Z/02 - Soul Society [Sub]",
+      "status": "ok"
+    },
+    {
+      "source": "pixel:/rwPVCu7Z/03 - Arrancar [Sub]",
+      "status": "ok"
+    },
+    {
+      "source": "pixel:rwPVCu7Z",
+      "status": "ok"
+    },
+    {
+      "source": "pixel:/goCGsiJG/2 - Soul Society [Dub]",
       "status": "ok"
     },
     {
@@ -134,23 +154,15 @@
       "status": "ok"
     },
     {
-      "source": "pixel:/rwPVCu7Z/02 - Soul Society [Sub]",
+      "source": "pixel:/y1AECf9N/2 - Lost Agent/EX Episode(s)",
       "status": "ok"
     },
     {
-      "source": "pixel:/y1AECf9N/0 - Specials",
+      "source": "pixel:/y1AECf9N/2 - Lost Agent",
       "status": "ok"
     },
     {
-      "source": "pixel:/rwPVCu7Z/03 - Arrancar [Sub]",
-      "status": "ok"
-    },
-    {
-      "source": "pixel:/rwPVCu7Z/01 - Substitute Soul Reaper [Sub]",
-      "status": "ok"
-    },
-    {
-      "source": "pixel:rwPVCu7Z",
+      "source": "pixel:/y1AECf9N/1 - Arrancar/Hollowed Bleach (v3)",
       "status": "ok"
     },
     {
@@ -163,34 +175,6 @@
     },
     {
       "source": "pixel:/9spuTVX2/2 - Lost Agent",
-      "status": "ok"
-    },
-    {
-      "source": "pixel:/y1AECf9N/1 - Arrancar/Hollowed Bleach (v3)",
-      "status": "ok"
-    },
-    {
-      "source": "pixel:/y1AECf9N/2 - Lost Agent/EX Episode(s)",
-      "status": "ok"
-    },
-    {
-      "source": "pixel:/y1AECf9N/2 - Lost Agent",
-      "status": "ok"
-    },
-    {
-      "source": "pixel:/9spuTVX2/1 - Arrancar/Hollowed Bleach (v2)/EX Episodes",
-      "status": "ok"
-    },
-    {
-      "source": "pixel:/9spuTVX2/1 - Arrancar/Hollowed Bleach (v2)",
-      "status": "ok"
-    },
-    {
-      "source": "pixel:/9spuTVX2/1 - Arrancar",
-      "status": "ok"
-    },
-    {
-      "source": "pixel:9spuTVX2",
       "status": "ok"
     },
     {
@@ -207,6 +191,22 @@
     },
     {
       "source": "pixel:y1AECf9N",
+      "status": "ok"
+    },
+    {
+      "source": "pixel:/9spuTVX2/1 - Arrancar/Hollowed Bleach (v2)/EX Episodes",
+      "status": "ok"
+    },
+    {
+      "source": "pixel:/9spuTVX2/1 - Arrancar/Hollowed Bleach (v2)",
+      "status": "ok"
+    },
+    {
+      "source": "pixel:/9spuTVX2/1 - Arrancar",
+      "status": "ok"
+    },
+    {
+      "source": "pixel:9spuTVX2",
       "status": "ok"
     }
   ],
