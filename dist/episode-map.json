@@ -613,56 +613,66 @@
     "id": "cb_s03e25",
     "season": 3,
     "episode": 25,
-    "project": "hb2",
-    "originalEpisode": "22",
-    "chapters": "286-292",
+    "project": "hb3",
+    "originalEpisode": "21",
+    "chapters": "287-292",
     "title": "THE BAD JOKE",
-    "streamCount": 4
+    "streamCount": 3
   },
   {
     "id": "cb_s03e26",
     "season": 3,
     "episode": 26,
-    "project": "hb2",
-    "originalEpisode": "23",
+    "project": "hb3",
+    "originalEpisode": "22",
     "chapters": "292-297",
     "title": "King of the Kill",
-    "streamCount": 4
+    "streamCount": 3
   },
   {
     "id": "cb_s03e27",
     "season": 3,
     "episode": 27,
-    "project": "hb2",
-    "originalEpisode": "24",
-    "chapters": "298-303",
-    "title": "INTRUDERZ",
-    "streamCount": 4
+    "project": "hb3",
+    "originalEpisode": "23",
+    "chapters": "298-302",
+    "title": "INTRUDERZ 2",
+    "streamCount": 3
   },
   {
     "id": "cb_s03e28",
     "season": 3,
     "episode": 28,
-    "project": "hb2",
-    "originalEpisode": "25",
-    "chapters": "304-308",
+    "project": "hb3",
+    "originalEpisode": "24",
+    "chapters": "302-306",
     "title": "Not Perfect is GOoD",
-    "streamCount": 4
+    "streamCount": 3
   },
   {
     "id": "cb_s03e29",
     "season": 3,
     "episode": 29,
-    "project": "hb2",
-    "originalEpisode": "26",
-    "chapters": "309-315",
-    "title": "TO CLOSE YOUR WORLD",
-    "streamCount": 4
+    "project": "hb3",
+    "originalEpisode": "25",
+    "chapters": "307-313",
+    "title": "Higher Than the Moon",
+    "streamCount": 3
   },
   {
     "id": "cb_s03e30",
     "season": 3,
     "episode": 30,
+    "project": "hb3",
+    "originalEpisode": "26",
+    "chapters": "313-315",
+    "title": "TO CLOSE YOUR WORLD",
+    "streamCount": 3
+  },
+  {
+    "id": "cb_s03e31",
+    "season": 3,
+    "episode": 31,
     "project": "hb2",
     "originalEpisode": "27",
     "chapters": "-108 to -104",
@@ -670,9 +680,9 @@
     "streamCount": 8
   },
   {
-    "id": "cb_s03e31",
+    "id": "cb_s03e32",
     "season": 3,
-    "episode": 31,
+    "episode": 32,
     "project": "hb2",
     "originalEpisode": "28",
     "chapters": "-104 to -101",
@@ -680,9 +690,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e32",
+    "id": "cb_s03e33",
     "season": 3,
-    "episode": 32,
+    "episode": 33,
     "project": "hb2",
     "originalEpisode": "29",
     "chapters": "-100 to -97",
@@ -690,9 +700,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e33",
+    "id": "cb_s03e34",
     "season": 3,
-    "episode": 33,
+    "episode": 34,
     "project": "hb2",
     "originalEpisode": "29.5",
     "chapters": "0.8",
@@ -700,9 +710,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e34",
+    "id": "cb_s03e35",
     "season": 3,
-    "episode": 34,
+    "episode": 35,
     "project": "hb2",
     "originalEpisode": "30",
     "chapters": "316-319",
@@ -710,9 +720,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e35",
+    "id": "cb_s03e36",
     "season": 3,
-    "episode": 35,
+    "episode": 36,
     "project": "hb2",
     "originalEpisode": "31",
     "chapters": "320-324",
@@ -720,9 +730,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e36",
+    "id": "cb_s03e37",
     "season": 3,
-    "episode": 36,
+    "episode": 37,
     "project": "hb2",
     "originalEpisode": "32",
     "chapters": "324-329",
@@ -730,9 +740,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e37",
+    "id": "cb_s03e38",
     "season": 3,
-    "episode": 37,
+    "episode": 38,
     "project": "hb2",
     "originalEpisode": "33",
     "chapters": "330-333",
@@ -740,9 +750,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e38",
+    "id": "cb_s03e39",
     "season": 3,
-    "episode": 38,
+    "episode": 39,
     "project": "hb2",
     "originalEpisode": "34",
     "chapters": "333-339",
@@ -750,9 +760,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e39",
+    "id": "cb_s03e40",
     "season": 3,
-    "episode": 39,
+    "episode": 40,
     "project": "hb2",
     "originalEpisode": "35",
     "chapters": "340-345",
@@ -760,9 +770,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e40",
+    "id": "cb_s03e41",
     "season": 3,
-    "episode": 40,
+    "episode": 41,
     "project": "hb2",
     "originalEpisode": "36",
     "chapters": "346-354",
@@ -770,9 +780,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e41",
+    "id": "cb_s03e42",
     "season": 3,
-    "episode": 41,
+    "episode": 42,
     "project": "hb2",
     "originalEpisode": "37",
     "chapters": "354-359, -16",
@@ -780,9 +790,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e42",
+    "id": "cb_s03e43",
     "season": 3,
-    "episode": 42,
+    "episode": 43,
     "project": "hb2",
     "originalEpisode": "38",
     "chapters": "359-364",
@@ -790,9 +800,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e43",
+    "id": "cb_s03e44",
     "season": 3,
-    "episode": 43,
+    "episode": 44,
     "project": "hb2",
     "originalEpisode": "39",
     "chapters": "365-371",
@@ -800,9 +810,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e44",
+    "id": "cb_s03e45",
     "season": 3,
-    "episode": 44,
+    "episode": 45,
     "project": "hb2",
     "originalEpisode": "40",
     "chapters": "372-375",
@@ -810,9 +820,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e45",
+    "id": "cb_s03e46",
     "season": 3,
-    "episode": 45,
+    "episode": 46,
     "project": "hb2",
     "originalEpisode": "41",
     "chapters": "375-377",
@@ -820,9 +830,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e46",
+    "id": "cb_s03e47",
     "season": 3,
-    "episode": 46,
+    "episode": 47,
     "project": "hb2",
     "originalEpisode": "42",
     "chapters": "378-383",
@@ -830,9 +840,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e47",
+    "id": "cb_s03e48",
     "season": 3,
-    "episode": 47,
+    "episode": 48,
     "project": "hb2",
     "originalEpisode": "43",
     "chapters": "383-387",
@@ -840,9 +850,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e48",
+    "id": "cb_s03e49",
     "season": 3,
-    "episode": 48,
+    "episode": 49,
     "project": "hb2",
     "originalEpisode": "44",
     "chapters": "388-395",
@@ -850,9 +860,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e49",
+    "id": "cb_s03e50",
     "season": 3,
-    "episode": 49,
+    "episode": 50,
     "project": "hb2",
     "originalEpisode": "45",
     "chapters": "396-401",
@@ -860,9 +870,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e50",
+    "id": "cb_s03e51",
     "season": 3,
-    "episode": 50,
+    "episode": 51,
     "project": "hb2",
     "originalEpisode": "46",
     "chapters": "402-407",
@@ -870,9 +880,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e51",
+    "id": "cb_s03e52",
     "season": 3,
-    "episode": 51,
+    "episode": 52,
     "project": "hb2",
     "originalEpisode": "47",
     "chapters": "408-411",
@@ -880,9 +890,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e52",
+    "id": "cb_s03e53",
     "season": 3,
-    "episode": 52,
+    "episode": 53,
     "project": "hb2",
     "originalEpisode": "48",
     "chapters": "412-416",
@@ -890,9 +900,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e53",
+    "id": "cb_s03e54",
     "season": 3,
-    "episode": 53,
+    "episode": 54,
     "project": "hb2",
     "originalEpisode": "49",
     "chapters": "417-421",
@@ -900,9 +910,9 @@
     "streamCount": 4
   },
   {
-    "id": "cb_s03e54",
+    "id": "cb_s03e55",
     "season": 3,
-    "episode": 54,
+    "episode": 55,
     "project": "hb2",
     "originalEpisode": "50",
     "chapters": "422-423",
