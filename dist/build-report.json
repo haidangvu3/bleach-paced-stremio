@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-18T11:47:48.692Z",
+  "builtAt": "2026-12-19T11:15:15.107Z",
   "offline": false,
   "seasonCounts": [
     9,
@@ -10,11 +10,11 @@
   "episodeCount": 104,
   "sources": [
     {
-      "source": "sheet:hb2",
+      "source": "sheet:cb",
       "status": "ok"
     },
     {
-      "source": "sheet:cb",
+      "source": "sheet:hb2",
       "status": "ok"
     },
     {
@@ -22,19 +22,15 @@
       "status": "ok"
     },
     {
-      "source": "drive:1CnR0_PgLmb7d0j7TNWP2BPjLHaNCwdVp",
-      "status": "ok"
-    },
-    {
       "source": "drive:15EIpp2j9rXfuoAPJlXF8ep74LABgMH2U",
       "status": "ok"
     },
     {
-      "source": "drive:1BQ2STVVDgtULuC9CwtKEYfSs8NPIIj0B",
+      "source": "drive:1CnR0_PgLmb7d0j7TNWP2BPjLHaNCwdVp",
       "status": "ok"
     },
     {
-      "source": "drive:16QcaWIAV1dhbphU_WltGNla3uK4Za_VM",
+      "source": "drive:1BQ2STVVDgtULuC9CwtKEYfSs8NPIIj0B",
       "status": "ok"
     },
     {
@@ -43,6 +39,18 @@
     },
     {
       "source": "drive:1zBfNvZuzVyydiRUQ3brixL_K4ykIENHH",
+      "status": "ok"
+    },
+    {
+      "source": "drive:16QcaWIAV1dhbphU_WltGNla3uK4Za_VM",
+      "status": "ok"
+    },
+    {
+      "source": "drive:16QcaWIAV1dhbphU_WltGNla3uK4Za_VM",
+      "status": "ok"
+    },
+    {
+      "source": "drive:1F20hXdUMZYozPCpE77vdsbVRaN92kOrd",
       "status": "ok"
     },
     {
@@ -58,23 +66,15 @@
       "status": "ok"
     },
     {
-      "source": "drive:1RE_3_E6yyXF9HYs8onWx9fjmqm9UDU50",
-      "status": "ok"
-    },
-    {
-      "source": "drive:16QcaWIAV1dhbphU_WltGNla3uK4Za_VM",
-      "status": "ok"
-    },
-    {
-      "source": "drive:1F20hXdUMZYozPCpE77vdsbVRaN92kOrd",
-      "status": "ok"
-    },
-    {
       "source": "drive:18V_VFzfRPWfLfFv_Nge5cBnCyKCwXDG0",
       "status": "ok"
     },
     {
-      "source": "drive:1oU5affNaIftsJnvTXeYeDYHgeFQmSkaY",
+      "source": "drive:1RE_3_E6yyXF9HYs8onWx9fjmqm9UDU50",
+      "status": "ok"
+    },
+    {
+      "source": "drive:1SfWvymu8GTCT3TnPrlHt0T9jxz8yhzUo",
       "status": "ok"
     },
     {
@@ -82,7 +82,7 @@
       "status": "ok"
     },
     {
-      "source": "drive:1SfWvymu8GTCT3TnPrlHt0T9jxz8yhzUo",
+      "source": "drive:1oU5affNaIftsJnvTXeYeDYHgeFQmSkaY",
       "status": "ok"
     },
     {
@@ -114,7 +114,7 @@
       "status": "ok"
     },
     {
-      "source": "pixel:/9spuTVX2/0 - Specials",
+      "source": "pixel:/goCGsiJG/1 - Substitute Soul Reaper [Dub]",
       "status": "ok"
     },
     {
@@ -126,7 +126,11 @@
       "status": "ok"
     },
     {
-      "source": "pixel:/goCGsiJG/1 - Substitute Soul Reaper [Dub]",
+      "source": "pixel:/9spuTVX2/0 - Specials",
+      "status": "ok"
+    },
+    {
+      "source": "pixel:/goCGsiJG/3 - Arrancar [Dub]",
       "status": "ok"
     },
     {
@@ -146,15 +150,7 @@
       "status": "ok"
     },
     {
-      "source": "pixel:/goCGsiJG/3 - Arrancar [Dub]",
-      "status": "ok"
-    },
-    {
       "source": "pixel:goCGsiJG",
-      "status": "ok"
-    },
-    {
-      "source": "pixel:/y1AECf9N/1 - Arrancar/Hollowed Bleach (v3)",
       "status": "ok"
     },
     {
@@ -167,6 +163,10 @@
     },
     {
       "source": "pixel:/9spuTVX2/2 - Lost Agent",
+      "status": "ok"
+    },
+    {
+      "source": "pixel:/y1AECf9N/1 - Arrancar/Hollowed Bleach (v3)",
       "status": "ok"
     },
     {
